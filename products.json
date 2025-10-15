@@ -1,0 +1,47 @@
+[
+  {
+    "name": "Leather Bag",
+    "description": "Elegant leather bag perfect for everyday use.",
+    "category": "Bags",
+    "price": 199,
+    "quantity": 30,
+    "rating": 0,
+    "image": "1739400000001-leather-bag.png"
+  },
+  {
+    "name": "Stylish Tote Bag",
+    "description": "Spacious tote bag with premium stitching.",
+    "category": "Bags",
+    "price": 249,
+    "quantity": 20,
+    "rating": 0,
+    "image": "1739400000002-stylish-tote-bag.png"
+  },
+  {
+    "name": "Chic Handbag",
+    "description": "Compact handbag for casual and formal wear.",
+    "category": "Bags",
+    "price": 179,
+    "quantity": 15,
+    "rating": 0,
+    "image": "1739400000003-chic-handbag.png"
+  },
+  {
+    "name": "Travel Bag",
+    "description": "Durable and stylish bag for weekend getaways.",
+    "category": "Bags",
+    "price": 299,
+    "quantity": 10,
+    "rating": 0,
+    "image": "1739400000004-travel-bag.png"
+  },
+  {
+    "name": "Classic Wallet",
+    "description": "Durable and timeless wallet with multiple slots.",
+    "category": "Wallets",
+    "price": 99,
+    "quantity": 25,
+    "rating": 0,
+    "image": "1739400000005-classic-wallet.png"
+  }
+]

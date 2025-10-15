@@ -1,0 +1,38 @@
+{
+  "name": "shoporia",
+  "version": "1.0.0",
+  "description": "Shoporia - E-commerce backend built with MongoDB, Express, Vue, and MongoDB (Mongoose).",
+  "main": "app.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js"
+  },
+  "keywords": [
+    "e-commerce",
+    "nodejs",
+    "express",
+    "mongoose",
+    "backend",
+    "shoporia"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^4.21.2",
+    "express-async-errors": "^3.1.1",
+    "helmet": "^7.2.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.19.1",
+    "morgan": "^1.10.0",
+    "multer": "^2.0.2",
+    "npm": "^11.6.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
